@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TIVORA | Pure, Unfiltered Goodness</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Space+Mono:wght@400;700&amp;family=Fraunces:opsz,wght@9..144,400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#91472a",
+              "primary-container": "#af5f40",
+              "surface": "#f8fbed",
+              "background": "#FDFBF7",
+              "on-background": "#191d15",
+              "on-surface": "#191d15",
+              "on-surface-variant": "#54433d",
+              "border-subtle": "#E5E0D8",
+              "outline-variant": "#dac1b9",
+              "secondary": "#55643a",
+              "secondary-container": "#d5e6b2",
+              "tertiary": "#7c5400",
+              "card-surface": "#FFFFFF"
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            spacing: {
+              "stack-lg": "32px",
+              "margin-desktop": "64px",
+              "margin-mobile": "20px",
+              "stack-sm": "8px",
+              "stack-md": "16px",
+              "gutter": "24px",
+              "container-max": "1440px"
+            },
+            fontFamily: {
+              "label-caps": ["Space Mono", "monospace"],
+              "headline-card": ["Fraunces", "serif"],
+              "display-hero": ["Fraunces", "serif"],
+              "body-main": ["Plus Jakarta Sans", "sans-serif"],
+              "ui-nav": ["Plus Jakarta Sans", "sans-serif"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #FDFBF7;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #191d15;
+        }
+        .announcement-bar {
+            background-color: #C06C4C;
+        }
+        .pill-button {
+            transition: all 0.2s ease-in-out;
+        }
+        .pill-button:active {
+            transform: scale(0.96);
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body class="bg-background">
+<!-- Announcement Bar -->
+<div class="announcement-bar h-[36px] flex items-center justify-center px-margin-mobile">
+<p class="text-white font-label-caps text-[12px] tracking-[1px] uppercase">
+            FREE SHIPPING ON ORDERS OVER $50 • 100% COLD PROCESSED &amp; ORGANIC
+        </p>
+</div>
+<!-- TopNavBar (Shared Component) -->
+<nav class="w-full sticky top-0 z-50 bg-surface border-b border-border-subtle flex justify-between items-center px-margin-mobile md:px-margin-desktop py-stack-md max-w-container-max mx-auto">
+<div class="flex items-center gap-10">
+<a class="font-display-hero text-[32px] font-extrabold tracking-tighter text-primary" href="#">TIVORA</a>
+<div class="hidden md:flex gap-8">
+<a class="font-ui-nav text-[14px] font-bold border-b-2 border-primary pb-1 text-primary" href="#">Shop All</a>
+<a class="font-ui-nav text-[14px] text-on-surface-variant hover:text-primary transition-colors" href="#">Rituals</a>
+<a class="font-ui-nav text-[14px] text-on-surface-variant hover:text-primary transition-colors" href="#">Ingredients</a>
+<a class="font-ui-nav text-[14px] text-on-surface-variant hover:text-primary transition-colors" href="#">Journal</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center border border-border-subtle rounded-full px-4 py-2 bg-white">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-[14px] ml-2 w-48" placeholder="Search essentials..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all relative">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
+</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-24">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<span class="inline-block bg-secondary-container text-secondary px-3 py-1 rounded-md font-label-caps text-[12px] tracking-widest uppercase">
+                        100% NATURAL &amp; SOLVENT FREE
+                    </span>
+<h1 class="font-display-hero text-[48px] md:text-[56px] leading-[1.1] text-on-background font-bold">
+                        Pure, Unfiltered Goodness For Your Daily Kitchen &amp; Rituals.
+                    </h1>
+<p class="font-body-main text-[18px] text-on-surface-variant max-w-lg">
+                        Thoughtfully sourced, minimally processed, and delivered from our soil to your sanctuary. Rediscover the vitality of true organic nourishment.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="pill-button bg-primary text-white px-8 py-4 rounded-full font-ui-nav font-bold hover:bg-primary-container">
+                            Shop The Collection
+                        </button>
+<button class="pill-button border border-secondary text-secondary px-8 py-4 rounded-full font-ui-nav font-bold hover:bg-secondary hover:text-white transition-colors">
+                            Our Story
+                        </button>
+</div>
+</div>
+<div class="relative aspect-square md:aspect-auto md:h-[600px] rounded-2xl overflow-hidden border border-border-subtle bg-white">
+<img class="w-full h-full object-cover" data-alt="A premium product arrangement featuring artisanal glass bottles of golden cold-pressed oils, organic coffee beans in textured paper bags, and dried herbal tea leaves. The lighting is soft and natural, emphasizing textures like wood, linen, and glass. The scene is set in a bright, minimalist kitchen with warm terracotta and cream tones reflecting a high-end wellness brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAWWjE3LyN9ejGhiqY-JMjt4RRoDho1tfC-7-dneRggxePuuAkYVUwZDra8N1e30DjrG7lfHiBduq4JO6CaN9H7v-SViFP_wxNOn5WgfPrH1uAx-EW00vF_jMjTes3dwFkDxk878d1T-0P3OY--LzGkvaS8ezJtNFdQ7kpefjRXywwTQgE9C5yyk17uw4inAhmkXZNIJy1CNyoiZnicxZUCXqHbikYWRhYxHfE1fJaAYlf348v27ki"/>
+</div>
+</div>
+</section>
+<!-- Category Grid -->
+<section class="bg-surface py-20 border-y border-border-subtle">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-12">
+<h2 class="font-display-hero text-[32px] font-bold">Shop by Ritual</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Oils -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-white rounded-xl border border-border-subtle overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up of a premium glass oil bottle with a minimalist label. Golden liquid inside glows under soft kitchen lighting. Styled with a branch of olives and a linen napkin. High-end modern organic aesthetic with cream and terracotta accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnj_BAywTYu5KxQpMEvtks2GKxndRfgVgWoUAGi3NBYSz7XLFPSc2ePA2WhsnqF9gFCQO0OjMrKP6SAr5b4vJwA-GB_SEPoKuK_G5HlM02z1oC-ul79dHZhHjsC3OvJ-teauBxUSy0T-Rf0LXewSqVsRO9K1BJ5YN8lKnIO9-Et5F8uyYwetWA5Pwibcp1Ko8ybTXKsvV-RLdRKgw8jHfKUg5UpYkQeagzfF7qlLZUQ54CHGX7Ct1q"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-white px-3 py-1 rounded font-label-caps text-[10px]">COOK &amp; DRIZZLE</span>
+</div>
+</div>
+<h3 class="font-headline-card text-[20px] text-center group-hover:text-primary transition-colors">Cold-Pressed Oils</h3>
+</div>
+<!-- Coffees -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-white rounded-xl border border-border-subtle overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artisanal coffee packaging sitting on a wooden surface beside a steaming ceramic mug. Warm morning light filters through, creating a cozy and revitalizing atmosphere. The packaging is earth-toned with clean serif typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfcyg93PtOH1bjpNFhG51GGsy5misONpmy8nvUsZRolwHsVPVqNM6I30P9I9qkxfc99r4C46z8M5wCUfhiF8lfA298cTxZq4C3xoGKBjwNGnJSMxdhsnelPc1rfOq8MsBgOAokBeEFhHkyXlD7k5FQrw55JA5ILjuwLy-tYNBlWdFENNqmnuNPzHzbEthxT_KJ9ma2GgkbGgecHsb3sS4_IFJlU4uxMzbTfrROMfPnmY6UEbaot5st"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary text-white px-3 py-1 rounded font-label-caps text-[10px]">BREW &amp; SIP</span>
+</div>
+</div>
+<h3 class="font-headline-card text-[20px] text-center group-hover:text-primary transition-colors">Instant Coffees</h3>
+</div>
+<!-- Teas -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-white rounded-xl border border-border-subtle overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Loose leaf herbal tea blends in a clear glass jar. Visible petals of chamomile and dried lavender. A wooden spoon rests nearby. The scene is bright and airy, evoking a sense of calm and natural healing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgEBlc8Y6ujTL4zYV30GJw3SB8Jpbeyt4pF9bTBFWWuS1bT9VtrpU80W20XYvuBiUxyS5QAD03wPmgQOiMTwF9OraVSplLa5FL2V0-cYLnx3otwHl0zHEFYOxGhS56okoaQadyxu9MwLCRdEiEdms2gEONVhvVOUE4l3TQWv6zEOWwVr65aaW79PaJtvwBkWscaqooNhSQZt_i5i85ymRY5GlF3weTRz_FJgt1eC28r8-lk7QHAaRq"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary text-white px-3 py-1 rounded font-label-caps text-[10px]">SOOTHE &amp; RENEW</span>
+</div>
+</div>
+<h3 class="font-headline-card text-[20px] text-center group-hover:text-primary transition-colors">Herbal Teas</h3>
+</div>
+<!-- Nuts -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-white rounded-xl border border-border-subtle overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A variety of raw, organic nuts including almonds and walnuts presented in a ceramic bowl. Moody, natural lighting highlights the rough textures and rich earth tones. Minimalist and high-end snack presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQj8Hr0cMXLe6q4LwD_MuE3VtvJq-tHNOMptfbgp3TIkAK9ABxPimEUeQoRGCILsjVt0RrxeP03s9Yor_OwNSlUpCJF9mR3nw0rVhAIQJhyMh6gcIhVjA_5MSdUrkNFt2YOx_RldR-Q5mJ4SOMWZANJGq9IJzjgTDPQnaQ-fL2rspTJb5MkgGzzH5GE0ZKQXlD2CKt20GVM8oX9UepOf4dQ5CXnrR4Ug54QMoC7S4Adg0O4GLOV0A6"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary-container text-white px-3 py-1 rounded font-label-caps text-[10px]">SNACK &amp; FUEL</span>
+</div>
+</div>
+<h3 class="font-headline-card text-[20px] text-center group-hover:text-primary transition-colors">Organic Nuts</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-24">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="max-w-2xl">
+<h2 class="font-display-hero text-[32px] md:text-[40px] font-bold mb-4">Kitchen Essentials</h2>
+<p class="font-body-main text-on-surface-variant">Our most-loved staples, crafted without compromise. Always cold-processed to preserve every drop of nutrition.</p>
+</div>
+<a class="text-primary font-bold border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="#">View All Products</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Product 1 -->
+<div class="bg-white border border-border-subtle rounded-lg p-stack-md flex flex-col group">
+<div class="aspect-square bg-surface mb-6 rounded-md overflow-hidden border border-border-subtle/50">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Product shot of Tivora Extra Virgin Olive Oil bottle. Minimalist design with a focus on the premium label and dark green glass. Set against a clean cream background with soft shadows. Modern organic wellness vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUqZzkz_4r989Xg2gwyWBwdFzngdIPSA3VuRzNBwHrNb4T8AXJAl9OCY9QiHBrPi3puw6jteJxszBNRJ4BSimXLHSeHKvmWjq5LjEPizqjqpnjLc9jjFesX5MP1_QquE154hz5WgUX2ROU0nkFS0IYf07F694WSu2iLQl1mZVHd2fNdw432CTyUChggW5rJMa7tIWeW9muraKwhtotMeHh6Oilz8hh2Pk6Vnnnl6GD87Kg7ISIxEwk"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-card text-[22px]">Extra Virgin Olive Oil</h3>
+<span class="font-body-main font-bold text-primary">$32.00</span>
+</div>
+<div class="flex items-center mb-6">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[12px] ml-2 text-on-surface-variant font-body-main">(128)</span>
+</div>
+<button class="w-full border border-primary text-primary py-3 rounded-full font-ui-nav font-bold hover:bg-primary hover:text-white transition-all">
+                            Add to Cart
+                        </button>
+</div>
+<!-- Product 2 -->
+<div class="bg-white border border-border-subtle rounded-lg p-stack-md flex flex-col group">
+<div class="aspect-square bg-surface mb-6 rounded-md overflow-hidden border border-border-subtle/50">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Organic Instant Coffee in a premium tin container. The label features elegant retro-modern typography. Soft ambient lighting creates a warm, premium feel. Minimalist studio setting with subtle earth tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWz2LVu7HcAeDggywRkxzCfAEclSRejG-T9bUUIzxZurVMHcab-mndAAODgfjMO3U6xZpsJsWwNUDZtZeZLdtCZ6732azfIeTivA8pgH4Mpp3FI-fova_qKp4GlR99lvmnlcz8k9UbHUtjzJpdMEJH3_Slk40bWxrWhqakBJ9gKP1OZWGLXp16dSd-bt1YlcHm6Nhx90y8JMfud2wdLxuSyzUMrByC5QAiScmQJzDmaA0fcQVIRIWs"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-card text-[22px]">Ethiopian Morning Brew</h3>
+<span class="font-body-main font-bold text-primary">$24.00</span>
+</div>
+<div class="flex items-center mb-6">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 0.5;">star_half</span>
+</div>
+<span class="text-[12px] ml-2 text-on-surface-variant font-body-main">(84)</span>
+</div>
+<button class="w-full border border-primary text-primary py-3 rounded-full font-ui-nav font-bold hover:bg-primary hover:text-white transition-all">
+                            Add to Cart
+                        </button>
+</div>
+<!-- Product 3 -->
+<div class="bg-white border border-border-subtle rounded-lg p-stack-md flex flex-col group">
+<div class="aspect-square bg-surface mb-6 rounded-md overflow-hidden border border-border-subtle/50">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Herbal tea blend in a biodegradable pouch. The package shows a small clear window revealing vibrant flowers and leaves. Clean, airy photography style. Soft lighting and natural textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw4W_jIV8HPqUyjMO_jiIQqoKcFg31zOh5yVGUJku9NoTnFSS0ofqyEIJe3mTpRd7I0A77bWB4c3bM0jV5N9SftLdarlJvSyZ0-O339wLvXnruxPlxS9xMAdiqHnTWk5d9AGTTUMCwPPIbBrWJxeQlnOJByGXMlXo6ejJZgx4dI2N1LwRYPvAXk740axGk6KfA6WAvRYq5nf2akrNgBM41ZM8vtT5kZ2I00i4iJp7TdZqcySXYo2Ke"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-card text-[22px]">Calm Ritual Tea</h3>
+<span class="font-body-main font-bold text-primary">$18.00</span>
+</div>
+<div class="flex items-center mb-6">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[12px] ml-2 text-on-surface-variant font-body-main">(215)</span>
+</div>
+<button class="w-full border border-primary text-primary py-3 rounded-full font-ui-nav font-bold hover:bg-primary hover:text-white transition-all">
+                            Add to Cart
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Quality Proof Banner -->
+<section class="border-y border-border-subtle py-16 bg-white">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="flex flex-col items-center">
+<div class="w-16 h-16 bg-surface-variant rounded-full flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-[32px]">temp_preferences_custom</span>
+</div>
+<h3 class="font-headline-card text-[24px] mb-2">100% Cold Processed</h3>
+<p class="text-on-surface-variant font-body-main">We never exceed 40°C, ensuring all natural enzymes and nutrients remain fully intact.</p>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-16 h-16 bg-surface-variant rounded-full flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-[32px]">visibility</span>
+</div>
+<h3 class="font-headline-card text-[24px] mb-2">Transparent Sourcing</h3>
+<p class="text-on-surface-variant font-body-main">Trace every single ingredient back to its origin farm with our digital sourcing map.</p>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-16 h-16 bg-surface-variant rounded-full flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-[32px]">eco</span>
+</div>
+<h3 class="font-headline-card text-[24px] mb-2">Zero Additives</h3>
+<p class="text-on-surface-variant font-body-main">No fillers, no preservatives, and no synthetic flavors. Just pure, whole-food goodness.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-24 bg-surface-container">
+<div class="max-w-4xl mx-auto px-margin-mobile text-center">
+<h2 class="font-display-hero text-[40px] font-bold mb-6">Join the Ritual</h2>
+<p class="font-body-main text-on-surface-variant mb-10 text-[18px]">Get 15% off your first order and stay updated with our seasonal harvests and wellness journals.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
+<input class="flex-grow px-6 py-4 rounded-full border border-border-subtle focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="your@email.com" type="email"/>
+<button class="pill-button bg-primary text-white px-10 py-4 rounded-full font-ui-nav font-bold whitespace-nowrap" type="submit">
+                        Subscribe
+                    </button>
+</form>
+<p class="mt-6 text-[12px] font-label-caps text-on-surface-variant">WE RESPECT YOUR PRIVACY. UNSUBSCRIBE ANYTIME.</p>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full py-stack-lg bg-surface-container border-t border-border-subtle flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop gap-stack-md">
+<div class="flex flex-col items-center md:items-start gap-2">
+<a class="font-display-hero text-[24px] text-primary font-bold" href="#">TIVORA</a>
+<p class="text-[12px] font-label-caps text-on-surface-variant">© 2024 TIVORA WELLNESS. MADE FOR GOODNESS.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-body-main text-[14px] text-on-surface-variant hover:text-primary transition-colors" href="#">Sourcing</a>
+<a class="font-body-main text-[14px] text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="font-body-main text-[14px] text-on-surface-variant hover:text-primary transition-colors" href="#">Terms</a>
+<a class="font-body-main text-[14px] text-on-surface-variant hover:text-primary transition-colors" href="#">Shipping</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 flex items-center justify-center border border-border-subtle rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-border-subtle rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for the search bar focus
+        const searchInput = document.querySelector('input[type="text"]');
+        const searchContainer = searchInput?.parentElement;
+
+        searchInput?.addEventListener('focus', () => {
+            searchContainer.classList.add('border-primary');
+            searchContainer.classList.add('ring-1');
+            searchContainer.classList.add('ring-primary');
+        });
+
+        searchInput?.addEventListener('blur', () => {
+            searchContainer.classList.remove('border-primary');
+            searchContainer.classList.remove('ring-1');
+            searchContainer.classList.remove('ring-primary');
+        });
+    </script>
+</body></html>
